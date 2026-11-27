@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — Escape Thanksgiving Dinner</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2a1a0e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Trebuchet MS", sans-serif; }
+  #wrap { position: relative; width: min(100vw, 1280px); }
+  canvas { display: block; width: 100%; height: auto; background: #ffd9a0; cursor: pointer; }
+  #help {
+    position: absolute; left: 0; right: 0; bottom: -34px;
+    text-align: center; color: #e8dcc0; font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game"></canvas>
+  <div id="help">SPACE / ↑ / CLICK jump &nbsp;•&nbsp; ↓ duck &nbsp;•&nbsp; SHIFT dash &nbsp;•&nbsp; R restart &nbsp;•&nbsp; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
